@@ -148,6 +148,10 @@
     {
       "files": [
         "app/components/comment-thread.tsx",
+        "app/components/lesson-chrome.tsx",
+        "app/components/lesson-full.tsx",
+        "app/components/lesson-quiz.tsx",
+        "app/lib/lesson-viewer.server.ts",
         "app/components/dev-ui.tsx",
         "app/components/monaco-markdown-editor.tsx",
         "app/components/notification-feed.tsx",
@@ -203,6 +207,10 @@
     {
       "files": [
         "app/lib/bookmarks.server.ts",
+        "app/components/lesson-chrome.tsx",
+        "app/components/lesson-full.tsx",
+        "app/components/lesson-quiz.tsx",
+        "app/lib/lesson-viewer.server.ts",
         "app/lib/comments.server.ts",
         "app/lib/enrollments.server.ts",
         "app/lib/notes.server.ts",
@@ -233,6 +241,10 @@
     },
     {
       "files": [
+        "app/components/lesson-chrome.tsx",
+        "app/components/lesson-full.tsx",
+        "app/components/lesson-quiz.tsx",
+        "app/lib/lesson-viewer.server.ts",
         "app/routes/courses.$slug.lessons.$lessonId.tsx",
         "request-logger/render.ts"
       ],
